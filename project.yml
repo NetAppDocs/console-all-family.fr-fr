@@ -11,5 +11,5 @@ settings:
   langs: fr-fr,us-en,de-de,es-es,it-it,pt-br,ja-jp,ko-kr,zh-cn,zh-tw
 sidebar:
   entries:
-  - title: NetApp Console et déploiement local de NetApp Console
+  - title: Découvrez le déploiement local de la NetApp Console
     url: "/index.html"

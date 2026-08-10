@@ -19,7 +19,7 @@ product-family:
     tags: console-local
   tiles:
   - title: Découvrez la NetApp Console et le déploiement local de NetApp Console
-    url: "/intro-family.html"
+    url: intro-family.html
     summary: Comparez le déploiement local de NetApp Console avec NetApp Console.
     tags: all, console, console-local
   - title: NetApp Console
