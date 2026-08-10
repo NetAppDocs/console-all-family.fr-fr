@@ -1,0 +1,35 @@
+---
+product-family:
+  title: NetApp Console et déploiement local de NetApp Console
+  lead: NetApp propose deux façons d’exécuter sa plateforme de gestion de stockage
+    unifiée avec NetApp Console et NetApp Console déploiement local. Toutes deux reposent
+    sur une base commune, mais elles diffèrent par leur architecture, leur connectivité,
+    l’étendue de leurs fonctionnalités et leur modèle opérationnel.
+  summary: 'NetApp propose deux façons d’exécuter sa plateforme de gestion unifiée
+    du stockage : NetApp Console et NetApp Console local deployment. Les deux partagent
+    une base commune, mais diffèrent par leur architecture, leur connectivité, l’étendue
+    de leurs fonctionnalités et leur modèle opérationnel.'
+  sidebarlinks:
+  - title: Tous
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console déploiement local
+    tags: console-local
+  tiles:
+  - title: Découvrez la NetApp Console et le déploiement local de NetApp Console
+    url: "/intro-family.html"
+    summary: Comparez le déploiement local de NetApp Console avec NetApp Console.
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: Découvrez comment NetApp Console vous aide à gérer votre environnement
+      de stockage de cloud hybride.
+    tags: console, all
+  - title: NetApp Console déploiement local
+    url: "../console-local-family/index.html"
+    summary: Découvrez comment le déploiement local de la NetApp Console offre aux
+      équipes une gestion intelligente des flottes dans les environnements sur site
+      à partir d’un plan de contrôle sécurisé.
+    tags: console-local, all
