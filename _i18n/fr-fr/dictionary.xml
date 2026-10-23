@@ -29,7 +29,6 @@
   <block id="69c0257b1ba8a3ba7687d4f7a9883d7f" category="list-text">Configurez les canaux de notification par e-mail et webhook afin que les alertes parviennent aux bonnes équipes lorsque les conditions de stockage changent. Les webhooks s’intègrent à vos outils de surveillance et de gestion des incidents existants.</block>
   <block id="00c24ecc0e9a6f1c6a5202f40e8c96c1" category="paragraph">Le déploiement local de la console prend en charge les clusters ONTAP sur site ainsi que NetApp Backup and Recovery. Il s’intègre à Active Directory pour l’authentification fédérée et prend en charge l’authentification multifacteur pour les utilisateurs locaux.</block>
   <block id="be6ca74d1ea996c7c4fe59d3f22d39a4" category="paragraph">Le déploiement local sur console est parfaitement adapté aux organisations disposant de vastes environnements ONTAP sur site qui nécessitent un provisionnement basé sur des politiques, des contrôles de conformité automatisés et une souveraineté des données totale.</block>
-  <block id="70b86d6aa7fb00fd1d760b33b8607159" category="inline-link-macro">Découvrez le déploiement local de la NetApp Console^.</block>
   <block id="0161e3d40bdbea6ca6998c8c60165b33" category="section-title">Comparaison des fonctionnalités</block>
   <block id="bfd15aa26ba0ced782240c4a8b7e517e" category="section-title">Gestion du stockage</block>
   <block id="21021ea0e52be8e9c599f4dff41e5be0" category="cell">Fonctionnalité</block>
@@ -79,6 +78,7 @@
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Découvrez comment NetApp Console vous aide à gérer votre environnement de stockage de cloud hybride.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Découvrez comment le déploiement local de la NetApp Console offre aux équipes une gestion intelligente des flottes dans les environnements sur site à partir d’un plan de contrôle sécurisé.</block>
   <block id="5ceffe99385ecce35b5a538a16ca57cb" category="paragraph"><block ref="dc7c11e9da585b9fa1e35ca44da95ccc" category="inline-link-rx"></block>.</block>
-  <block id="f64bf1d04df251b82d06554b478f9ae4" category="paragraph"><block ref="f64bf1d04df251b82d06554b478f9ae4" category="inline-link-macro-rx"></block></block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Découvrez le déploiement local de la NetApp Console</block>
+  <block id="52ae244e9f2a39b24f6e7062c06f1548" category="inline-link-macro">Découvrez le déploiement local de NetApp Console.</block>
+  <block id="a8f4a115cb2472a4344e18b6a59c28a7" category="paragraph"><block ref="a8f4a115cb2472a4344e18b6a59c28a7" category="inline-link-macro-rx"></block></block>
 </blocks>
