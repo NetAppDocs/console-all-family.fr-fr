@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp propose deux façons d’exécuter sa plateforme de gestion unifiée du stockage : NetApp Console et NetApp Console local deployment. Les deux partagent une base commune, mais diffèrent par leur architecture, leur connectivité, l’étendue de leurs fonctionnalités et leur modèle opérationnel.</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console et déploiement local de NetApp Console</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Tous</block>
-  <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Découvrez comment NetApp Console vous aide à gérer votre environnement de stockage de cloud hybride.</block>
-  <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Découvrez comment le déploiement local de la NetApp Console offre aux équipes une gestion intelligente des flottes dans les environnements sur site à partir d’un plan de contrôle sécurisé.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Découvrez le déploiement local de la NetApp Console</block>
   <block id="dad0d3e68d548dfae227d7773de88893" category="summary">Comparez NetApp Console (SaaS) avec le déploiement local de NetApp Console, une machine virtuelle (VM) auto-hébergée pour les systèmes ONTAP, StorageGRID et E-Series.</block>
   <block id="0987cd93e23263995c645ae66e101eb6" category="admonition">Choisissez NetApp Console si vous gérez des environnements cloud et sur site et souhaitez que NetApp gère l’infrastructure de la plateforme. Choisissez le déploiement local de NetApp Console si vous gérez un vaste environnement de stockage sur site et avez besoin d’une gestion du stockage basée sur des politiques ainsi que d’un trafic de gestion qui reste dans votre propre infrastructure.</block>
@@ -79,4 +77,6 @@
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">Console VM de déploiement local</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">Le trafic de gestion reste dans votre environnement, à l’exception des messages AutoSupport, des sauvegardes Backup and Recovery vers Amazon S3 ou Azure Blob Storage, et des requêtes adressées au point de terminaison du grand modèle de langage que vous configurez</block>
   <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">Découvrez les différences entre le déploiement local de NetApp Console et NetApp Console.</block>
+  <block id="dab7430adb983e1aa85bb53341eb54a2" category="sidebar">Découvrez comment NetApp Console vous aide à gérer votre environnement de stockage de cloud hybride.</block>
+  <block id="3f5eb798fc6d1484e3c504b9929eabf6" category="sidebar">Découvrez comment le déploiement local de NetApp Console offre aux équipes une gestion intelligente des flottes dans des environnements sur site à partir d’un plan de contrôle unique et sécurisé.</block>
 </blocks>

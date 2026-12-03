@@ -30,7 +30,7 @@ product-family:
     tags: console, all
   - title: Découvrez le déploiement local de la NetApp Console
     url: "../console-local-family/index.html"
-    summary: Découvrez comment le déploiement local de la NetApp Console offre aux
-      équipes une gestion intelligente des flottes dans les environnements sur site
-      à partir d’un plan de contrôle sécurisé.
+    summary: Découvrez comment le déploiement local de NetApp Console offre aux équipes
+      une gestion intelligente des flottes dans des environnements sur site à partir
+      d’un plan de contrôle unique et sécurisé.
     tags: console-local, all
